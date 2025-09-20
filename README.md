@@ -1,1 +1,1 @@
-# README.md
+# Hi, I'm Azhar Ali 👋 🚀 Software Engineer | Problem Solver | Open Source Enthusiast    ### 🔧 Technologies & Tools - Languages: C, C++, Python, JavaScript - Frameworks: React, Node.js, Django - Tools: Git, Docker, VS Code    ### 📌 Featured Projects - 🐍 [Snake Game in C]    ### 🌱 Currently Learning - Advanced Data Structures   - Cloud Computing (AWS)    ### 📫 How to reach me - Email: dahnazhar5@gmail.com   - LinkedIn: https://www.linkedin.com/in/azhar-ali-a9149a32a/
